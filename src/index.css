@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+*{
+   font-family: "Sora", sans-serif;
+   color: #131313;
+}
+.text-gray{
+   color: rgba(19, 19, 19, 0.7);
+}
+.border-hr{
+   color: rgba(19, 19, 19, 0.2);
+}
